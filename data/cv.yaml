@@ -1,0 +1,75 @@
+name: Susanne Pfeuffer
+role: IT-Specialist
+intro:
+  - "Hier findet ihr Infos über meine beruflichen Stationen und Skills, die ich im Berufsleben erlernt habe und die mich auch privat beschäftigen."
+  - "Viel Spaß auf dieser Seite!"
+
+experience:
+  - title: IT-Specialist
+    company: Kuhn IT, Welzheim
+    period: "seit 09/2026"
+    current: true
+    description: "Betreuung der Hyper-V-Infrastruktur, Automatisierung mit PowerShell, Backup mit Veeam, Monitoring mit Zabbix, Hosting allgemein."
+  - title: Solution Architect
+    company: Datagroup
+    period: "2023 – 2026"
+    description: "Administration der VMware-Umgebung der Kunden- und internen Systeme: ESXi, vCenter, Scripting in PowerShell, Teilprojektplanung, Patchmanagement der ESXi-Hosts."
+  - title: System Specialist VMware
+    company: Fujitsu
+    period: "2022 – 2023"
+    description: "Administration der VMware-Umgebung der Kunden- und internen Systeme: ESXi, vCenter, Scripting in PowerShell, Teilprojektplanung, Ausführung von GxP-relevanten Changes, Patchmanagement der ESXi-Hosts und des Teams Windows Server, Koordination der indischen Kollegen im 1st Level Support."
+  - title: IT-Systemadministratorin
+    company: DHBW Präsidium
+    period: "2020 – 2022"
+    description: "Systemadministration der virtuellen Systeme und Infrastruktur, Serveradministration Windows und Linux, Backup mit Veeam, Automatisierung mit PowerShell und Ansible (noch im Ausbau), Administration der VMware-Umgebung (vCenter, PowerCLI, ESXi-Hosts)."
+  - title: IT-Systemadministratorin
+    company: SPH AG
+    period: "2019"
+    description: "Systemadministration der virtuellen Systeme und Infrastruktur, Client- und Serverbetreuung, Patchmanagement, SCCM, Azure."
+  - title: IT-Systemadministratorin
+    company: BITBW (IT Baden-Württemberg)
+    period: "2014 – 2019"
+    description: "Systemadministration der virtuellen Systeme und Infrastruktur des Landes Baden-Württemberg."
+  - title: IT-Systemadministratorin
+    company: SOHO4U
+    period: "2011 – 2014"
+    description: "Kundensupport, Administration der Server, Hardwareaustausch und Beschaffung, Neuinstallationen, Administration der Telefonanlage."
+
+education:
+  - title: BEng IT-Forensik (ohne Abschluss)
+    institution: Wings Fernstudium
+    period: "2026"
+  - title: IT-Systemkauffrau
+    institution: IBM Deutschland
+    period: "2000 – 2003"
+
+skills:
+  - group: Virtualisierung & Cloud
+    items:
+      - "VMware (vSphere ab 5.0, vRealize Automation, vRealize Orchestrator, ESXi, vCenter, PowerCLI)"
+      - Microsoft Hyper-V
+      - Microsoft Azure
+      - Hosting
+  - group: Betriebssysteme
+    items:
+      - "Windows Server und Clients (XP, Vista, 7, 10, 2003, 2008, 2012, 2016, 2019)"
+      - Linux
+  - group: Automatisierung & Entwicklung
+    items:
+      - PowerShell
+      - C#
+      - HTML, XML, PHP
+      - Webdesign
+  - group: Infrastruktur & Betrieb
+    items:
+      - Active Directory
+      - Exchange
+      - Netzwerk-Administration
+      - Monitoring (Zabbix)
+      - Backup (Backup Exec, Veeam)
+      - ITIL
+  - group: Tools
+    items:
+      - MS Office
+      - OTRS
+      - USU Valuemation

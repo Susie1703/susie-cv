@@ -1,0 +1,13 @@
+baseURL = "https://www.pfeuffer.me/"
+locale = "de-DE"
+defaultContentLanguage = "de"
+title = "Susanne Pfeuffer – CV"
+disableKinds = ["taxonomy", "term", "RSS", "sitemap"]
+
+[params]
+  description = "Lebenslauf von Susanne Pfeuffer, IT-Specialist"
+  # Optional: Links für die Seitenleiste. Leer lassen = wird nicht angezeigt.
+  linkedin = "https://www.linkedin.com/in/susanne-pfeuffer-1b946057/"
+  github = "https://github.com/Susie1703"
+  # Optional: Foto, Datei in static/ ablegen, z. B. "/foto.jpg"
+  photo = "susie.jpg"

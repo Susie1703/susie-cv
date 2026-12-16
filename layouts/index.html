@@ -1,0 +1,61 @@
+{{ define "main" }}
+{{ $cv := hugo.Data.cv }}
+<div class="page">
+  <aside class="sidebar">
+    {{ with site.Params.photo }}<img class="photo" src="{{ . }}" alt="Foto von {{ $cv.name }}">{{ end }}
+    <h1>{{ $cv.name }}</h1>
+    <p class="role">{{ $cv.role }}</p>
+
+    {{ if or site.Params.linkedin site.Params.github }}
+    <ul class="links">
+      {{ with site.Params.linkedin }}<li><a href="{{ . }}" rel="me noopener" target="_blank">LinkedIn</a></li>{{ end }}
+      {{ with site.Params.github }}<li><a href="{{ . }}" rel="me noopener" target="_blank">GitHub</a></li>{{ end }}
+    </ul>
+    {{ end }}
+
+    <section class="skills" aria-labelledby="skills-h">
+      <h2 id="skills-h">Skills</h2>
+      {{ range $cv.skills }}
+      <h3>{{ .group }}</h3>
+      <ul>
+        {{ range .items }}<li>{{ . }}</li>{{ end }}
+      </ul>
+      {{ end }}
+    </section>
+  </aside>
+
+  <main class="content">
+    <section class="intro">
+      {{ range $cv.intro }}<p>{{ . }}</p>{{ end }}
+    </section>
+
+    <section aria-labelledby="exp-h">
+      <h2 id="exp-h">Erfahrung</h2>
+      <ol class="timeline">
+        {{ range $cv.experience }}
+        <li{{ if .current }} class="current"{{ end }}>
+          <div class="meta">{{ .period }}</div>
+          <h3>{{ .title }} <span class="company">· {{ .company }}</span></h3>
+          {{ with .description }}<p>{{ . }}</p>{{ end }}
+        </li>
+        {{ end }}
+      </ol>
+    </section>
+
+    <section aria-labelledby="edu-h">
+      <h2 id="edu-h">Ausbildung</h2>
+      <ol class="timeline">
+        {{ range $cv.education }}
+        <li>
+          <div class="meta">{{ .period }}</div>
+          <h3>{{ .title }}</h3>
+          <p class="inst">{{ .institution }}</p>
+        </li>
+        {{ end }}
+      </ol>
+    </section>
+
+    <footer>Copyright © {{ now.Year }} | {{ $cv.name }}</footer>
+  </main>
+</div>
+{{ end }}
