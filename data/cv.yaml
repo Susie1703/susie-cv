@@ -60,7 +60,7 @@ skills:
     items:
       - Active Directory
       - Monitoring (Zabbix)
-      - Backup ( Veeam)
+      - Backup (Veeam)
       - ITIL
   - group: Tools
     items:
