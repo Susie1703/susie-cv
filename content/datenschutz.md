@@ -1,6 +1,6 @@
 ---
 title: "Datenschutz"
-description: "Datenschutzerklärung für my-susie.de"
+description: "Datenschutzerklärung für pfeuffer.me"
 draft: false
 ---
 
@@ -10,7 +10,7 @@ Susanne Pfeuffer
  
 74429 Sulzbach-Laufen
 
-E-Mail: webmaster@my-susie.de
+E-Mail: bewerbung@pfeuffer.me
 
 ## 2. Allgemeines
 
@@ -51,7 +51,7 @@ Du hast jederzeit das Recht auf:
 - Datenübertragbarkeit (Art. 20 DSGVO)
 - Widerspruch gegen die Verarbeitung (Art. 21 DSGVO)
 
-Wende dich dafür an webmaster@my-susie.de. Außerdem kannst du dich bei einer Datenschutz-Aufsichtsbehörde beschweren, zum Beispiel beim Landesbeauftragten für den Datenschutz und die Informationsfreiheit Baden-Württemberg.
+Wende dich dafür an bewerbung@pfeuffer.me. Außerdem kannst du dich bei einer Datenschutz-Aufsichtsbehörde beschweren, zum Beispiel beim Landesbeauftragten für den Datenschutz und die Informationsfreiheit Baden-Württemberg.
 
 ## 8. Änderungen
 

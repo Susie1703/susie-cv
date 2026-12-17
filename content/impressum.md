@@ -1,6 +1,6 @@
 ---
 title: "Impressum"
-description: "Anbieterkennzeichnung für my-susie.de"
+description: "Anbieterkennzeichnung für pfeuffer.me"
 draft: false
 ---
 
@@ -13,7 +13,7 @@ Susanne Pfeuffer
 
 ## Kontakt
 
-E-Mail: webmaster@my-susie.de  
+E-Mail: bewerbung@pfeuffer.me  
 
 
 ## Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV
